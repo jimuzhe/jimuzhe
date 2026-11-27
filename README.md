@@ -1,8 +1,8 @@
-![LongDz · @jimuzhe](./assets/terminal.svg)
+### Hi, I'm LongDz 👋
 
-I’m a full-stack developer who likes building products independently, from designing the interface to writing the code behind it.
+I’m a full-stack developer who likes designing and building my own products, from the first sketch to something people can use.
 
-I enjoy competitive programming, and I’m curious about how machine learning and AI can make everyday tools more useful.
+I enjoy competitive programming and like digging into how machine learning and large language models (LLMs) work.
 
 <p>
   <img src="./assets/stack-a.svg" width="228" height="26" alt="Rust, Swift, Flutter">
