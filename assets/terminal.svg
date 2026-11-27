@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="200" viewBox="0 0 760 200" role="img" aria-labelledby="title">
+<title id="title">LongDz · @jimuzhe</title>
+<defs>
+  <linearGradient id="shell" x2="1" y2="1" gradientUnits="objectBoundingBox">
+    <stop stop-color="#131b18"/><stop offset="1" stop-color="#1a2921"/>
+  </linearGradient>
+  <pattern id="grid" width="13" height="13" patternUnits="userSpaceOnUse">
+    <circle cx="6.5" cy="6.5" r="1.1" fill="#8cab94" opacity=".28"/>
+  </pattern>
+  <clipPath id="window"><rect width="760" height="200" rx="12"/></clipPath>
+  <rect id="cell" width="9" height="9" rx="1.35"/>
+</defs>
+<g clip-path="url(#window)">
+  <rect width="760" height="200" fill="url(#shell)"/>
+  <rect width="760" height="43" fill="#202c26"/>
+  <path d="M0 43.5H760" stroke="#3c4d40"/>
+  <g>
+    <circle cx="25" cy="21.5" r="4.5" fill="#b98276"/>
+    <circle cx="42" cy="21.5" r="4.5" fill="#c4ab76"/>
+    <circle cx="59" cy="21.5" r="4.5" fill="#8ab28d"/>
+  </g>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace">
+    <text x="80" y="27" fill="#bac7bb" font-size="18">jimuzhe@github</text>
+    <text x="31" y="93" fill="#b5c9b7" font-size="21"><tspan fill="#a9d5a3">$</tspan> whoami</text>
+    <text x="28" y="161" fill="#edf2e8" font-size="66" font-weight="700" letter-spacing="-4">LongDz</text>
+  </g>
+  <rect x="437" y="56" width="285" height="130" fill="url(#grid)"/>
+  <!-- A terminal cursor drawn on the same 13px grid as the surrounding dots. -->
+  <g transform="translate(496 80)" fill="#a9d5a3">
+    <g opacity=".14">
+      <use href="#cell" x="26" y="0"/><use href="#cell" x="39" y="13"/><use href="#cell" x="52" y="26"/>
+      <use href="#cell" x="65" y="39"/><use href="#cell" x="52" y="52"/><use href="#cell" x="39" y="65"/><use href="#cell" x="26" y="78"/>
+    </g>
+    <g opacity=".28">
+      <use href="#cell" x="13" y="0"/><use href="#cell" x="26" y="13"/><use href="#cell" x="39" y="26"/>
+      <use href="#cell" x="52" y="39"/><use href="#cell" x="39" y="52"/><use href="#cell" x="26" y="65"/><use href="#cell" x="13" y="78"/>
+    </g>
+    <g opacity=".94">
+      <use href="#cell" x="0" y="0"/><use href="#cell" x="13" y="13"/><use href="#cell" x="26" y="26"/>
+      <use href="#cell" x="39" y="39"/><use href="#cell" x="26" y="52"/><use href="#cell" x="13" y="65"/><use href="#cell" x="0" y="78"/>
+      <use href="#cell" x="78" y="78"/><use href="#cell" x="91" y="78"/><use href="#cell" x="104" y="78"/><use href="#cell" x="117" y="78"/>
+    </g>
+    <rect x="143" y="68" width="10" height="19" rx="1" fill="#d8eac7"/>
+  </g>
+</g>
+<rect x=".5" y=".5" width="759" height="199" rx="11.5" fill="none" stroke="#3c4d40"/>
+</svg>
